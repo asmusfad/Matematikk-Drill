@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<title>Mattedrill</title>
+<meta name="claude:search" content="Mattedrill for mellomtrinnet: velg tema (addisjon, subtraksjon, gangetabellen, deling, desimaltall eller blanda) og vanskelighetsgrad, og løs 10 oppgaver med umiddelbar tilbakemelding og poengsum. Rutete ark-design. Også kjent som regnetrening eller matteapp for barn.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="home">
+  <h1>Mattedrill</h1>
+  <p class="lead">Velg tema og nivå, og løs 10 oppgaver.</p>
+  <h2>Tema</h2>
+  <div class="themes" id="themes"></div>
+  <h2>Nivå</h2>
+  <div class="levels" id="levels"></div>
+  <button class="go" id="start" disabled>Start</button>
+</section>
+
+<section id="quiz" class="hide">
+  <div class="top"><strong id="label"></strong><button class="quit" id="quit">Avslutt</button></div>
+  <div class="bar" role="progressbar" aria-label="Framdrift"><i id="prog"></i></div>
+  <div class="q">
+    <div class="text" id="qtext"></div>
+    <div class="ans">
+      <input id="inp" type="text" inputmode="decimal" autocomplete="off" aria-label="Svar">
+      <button id="check">Svar</button>
+    </div>
+    <div class="fb" id="fb" role="status"></div>
+  </div>
+</section>
+
+<section id="result" class="hide">
+  <div class="res">
+    <div id="rmsg" style="font-size:1.3rem;font-weight:800"></div>
+    <div class="score" id="rscore"></div>
+    <ul class="miss" id="miss"></ul>
+  </div>
+  <div class="row">
+    <button class="go" id="again">Prøv igjen</button>
+    <button class="go alt" id="back">Velg nytt tema</button>
+  </div>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
